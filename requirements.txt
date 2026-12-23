@@ -1,0 +1,19 @@
+# Core Telegram Bot Framework
+aiogram>=3.17.0,<4.0.0
+
+# Official Google Gen AI SDK
+google-genai>=1.0.0
+
+# Asynchronous SQLite Driver
+aiosqlite>=0.20.0
+
+# Configuration & Environment Management
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+python-dotenv>=1.0.1
+
+# Timezone Support
+pytz>=2024.2
+
+# Background Scheduler for Auto-messages
+apscheduler>=3.10.4
