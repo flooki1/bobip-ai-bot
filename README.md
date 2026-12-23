@@ -1,5 +1,15 @@
 # 🌸 بوبیپ (Bobip) - ربات تلگرام گفت‌وگومحور و شخصیت‌محور هوشمند
 
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
+![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gen_AI-Gemini-4285F4?logo=google&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Release](https://img.shields.io/badge/Release-v1.0.0-blue)
+
+> **English Overview:** A production-ready, modular conversational AI Telegram bot with a consistent Persian persona, short- and long-term user memory, **multi-key Gemini API rotation & failover**, daily quota management, premium subscription workflow, and a full admin panel. Built with `Python 3.11+`, `aiogram 3`, `aiosqlite`, and the official `Google Gen AI SDK`.
+
+---
+
 یک ربات تلگرام کامل، ماژولار و تولیدی با شخصیت دخترانه، بانمک، باهوش و شوخ‌طبع با لحن فارسی محاوره‌ای، ساخته‌شده با **Python 3.11+**، **aiogram 3.x**، **SQLite (aiosqlite)** و **Google Gen AI SDK رسمی**.
 
 ---
